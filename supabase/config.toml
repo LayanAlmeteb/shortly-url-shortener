@@ -1,0 +1,10 @@
+project_id = "url_shortener"
+
+[functions.create-link]
+verify_jwt = true
+
+[functions.manage-link]
+verify_jwt = true
+
+[functions.resolve]
+verify_jwt = false
